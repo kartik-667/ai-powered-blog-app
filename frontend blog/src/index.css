@@ -1,4 +1,23 @@
-:root {
+@import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Ephesis&family=Outfit:wght@100..900&family=Playwrite+CU:wght@100..400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* * means apply to all */
+*{
+  font-family: "Outfit", sans-serif;
+
+}
+
+::-webkit-scrollbar{
+  display: none;
+}
+
+
+
+/* :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
@@ -65,4 +84,4 @@ button:focus-visible {
   button {
     background-color: #f9f9f9;
   }
-}
+} */
