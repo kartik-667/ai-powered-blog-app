@@ -3,7 +3,7 @@ import {blog_data} from '../assets/assets'
 import { useNavigate } from 'react-router-dom'
 
 function BlogCard({blog}) {
-    const {description,image,category,_id,title,subTitle}=blog
+    const {description,image,category,_id,title}=blog
     const navigate=useNavigate()
     // const data=blog_data[0]
   return (
@@ -15,7 +15,7 @@ function BlogCard({blog}) {
             <span className='mb-4 mt-2'>{category}</span>
             <div>
                 <h1>{title} </h1>
-                <h2>{description.slice(0,80)}</h2>
+                <h2 dangerouslySetInnerHTML={{__html:description.slice(0,80)}}>{}</h2>
             </div>
         </div>
       

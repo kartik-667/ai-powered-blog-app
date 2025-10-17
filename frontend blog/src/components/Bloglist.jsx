@@ -17,9 +17,16 @@ function Bloglist() {
       </div>
       <div className='flex flex-wrap gap-1 w-full justify-center gap-3'>
         {/* contains blog cards */}
-        {blog_data.map((blog)=>(
+        
+        
+
+        {/* filter return a new array so map on it */}
+        {blog_data.filter((blog)=> menuitem==="All" ? true : blog.category===menuitem).map((blog)=>(
+          <BlogCard key={blog._id} blog={blog}></BlogCard>
+        )) }
+        {/* {blog_data.map((blog)=>(
           <BlogCard blog={blog}></BlogCard>
-        ))}
+        ))} */}
         
       </div>
 
