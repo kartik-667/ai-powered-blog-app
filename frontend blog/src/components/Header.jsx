@@ -15,7 +15,7 @@ function Header() {
 
             <form className='flex justify-between border rounded border-gray-300 bg-white overflow-hidden ' >
                 <input className='outline-none w-full pl-4 ' type="text" name="" id="" placeholder='search for blogs..' required />
-                <button className='text-white bg-blue-500 px-8 py-2 m-1.5 rounded cursor-pointer hover:scale-105 transition-all'>Search</button>
+                <button type='button' className='text-white bg-blue-500 px-8 py-2 m-1.5 rounded cursor-pointer hover:scale-105 transition-all'>Search</button>
             </form>
 
         </div>
