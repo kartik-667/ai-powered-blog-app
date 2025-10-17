@@ -12,6 +12,8 @@ function App() {
     <Route path='/blog' element={<Blog></Blog>}></Route>
     <Route path='/login' element={<Login></Login>}></Route>
 
+    <Route path='/blog/:id' element={<Login></Login>}></Route>
+
     </Routes>
       
 

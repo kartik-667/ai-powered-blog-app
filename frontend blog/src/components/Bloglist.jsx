@@ -1,5 +1,7 @@
 import React, { useState } from 'react'
 import {blogCategories} from '../assets/assets'
+import BlogCard from './BlogCard'
+import { blog_data } from '../assets/assets'
 function Bloglist() {
   const [menuitem, setmenuitem] = useState("All")
 
@@ -13,8 +15,12 @@ function Bloglist() {
         ))}
 
       </div>
-      <div>
+      <div className='flex flex-wrap gap-1 w-full justify-center gap-3'>
         {/* contains blog cards */}
+        {blog_data.map((blog)=>(
+          <BlogCard blog={blog}></BlogCard>
+        ))}
+        
       </div>
 
       
